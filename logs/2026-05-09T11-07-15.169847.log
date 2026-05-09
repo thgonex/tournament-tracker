@@ -1,0 +1,1 @@
+{"L":"FATAL","T":"2026-05-09T14:07:15.488+0300","C":"app/main.go:56","M":"db ping error","error":"dial tcp: lookup db: no such host","S":"main.main\n\t/home/thgonex/go-prod/project/tournament-tracker-api/cmd/app/main.go:56\nruntime.main\n\t/nix/store/iddfsiin06wvha5n6mrznhsm3jbn0vzf-go-1.25.8/share/go/src/runtime/proc.go:285"}
